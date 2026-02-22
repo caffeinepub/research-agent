@@ -1,0 +1,20 @@
+{
+  "kind": "spec_vs_diff_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-21T18:23:20.889Z",
+  "summary": "The BuildRequest explicitly states 'Do not modify any existing code' and 'Use the exact same codebase that was previously built', yet the diff shows modification to project_state.json. This file modification violates the core constraint. Additionally, the BuildRequest has no requirements or acceptance criteria, so no missing requirements exist. However, any modification to the codebase constitutes a hallucinated feature given the constraints.",
+  "missing_requirements": [],
+  "hallucinated_features": [
+    {
+      "description": "Modified project_state.json file, specifically updating the projectStateVersion from an earlier value to 5 and potentially other fields",
+      "reason": "BuildRequest constraint explicitly forbids modifying any existing code. The diff shows project_state.json was modified, which directly violates the 'Do not modify any existing code' constraint.",
+      "evidence": [
+        "project_state.json"
+      ]
+    }
+  ],
+  "confidence": 0.95,
+  "changed_files": [
+    "project_state.json"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "frontend/src/App.tsx": "Main application component with landing page, search interface, and results display using dark theme with gradient accents and responsive layout.",
+  "frontend/src/components/SearchBar.tsx": "Reusable search input component with submit button that handles query submission and validation.",
+  "frontend/src/components/LoadingSpinner.tsx": "Animated loading indicator with pulsing gradient background and spinning icon for research operations.",
+  "frontend/src/components/ResearchResults.tsx": "Results display component showing AI summary, timestamp, source count, and web sources grid with expandable JSON viewer.",
+  "frontend/src/components/SourceCard.tsx": "Individual source card component displaying title, URL, and snippet with hover effects and external link icon.",
+  "frontend/src/components/JsonViewer.tsx": "Collapsible JSON viewer with copy-to-clipboard functionality for displaying raw API response data.",
+  "frontend/src/components/ErrorMessage.tsx": "Error alert component with retry button for displaying user-friendly error messages.",
+  "frontend/src/hooks/useQueries.ts": "Custom React hook managing research query submission, loading states, and mock data generation for demonstration.",
+  "frontend/src/index.css": "Global styles with OKLCH dark theme color system, custom scrollbar, and smooth animations.",
+  "frontend/tailwind.config.js": "Tailwind configuration with extended color palette using purple/blue gradients, custom border radius, and animation utilities."
+}

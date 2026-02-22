@@ -1,0 +1,21 @@
+{
+  "backend/main.mo": "Motoko actor defining ResearchQueryResponse and Source types with a single public function researchQuery that accepts query text, summary, and sources, returning them with a timestamp.",
+  "feature_evidence.json": "Empty feature evidence report JSON file with no features documented.",
+  "frontend-file-summaries.txt": "JSON-formatted summaries of frontend components including App, SearchBar, LoadingSpinner, ResearchResults, SourceCard, JsonViewer, ErrorMessage, useQueries hook, and styling configurations.",
+  "frontend/index.css": "Tailwind CSS configuration with OKLCH color system defining light and dark theme CSS variables for background, foreground, borders, charts, and sidebar components.",
+  "frontend/index.html": "HTML entry point with root div and module script loading main.tsx for the Research Agent application.",
+  "frontend/src/App.tsx": "Main React application component with QueryClient, ThemeProvider, landing page with search interface, results display, header with branding, and footer with Caffeine attribution.",
+  "frontend/src/components/ErrorMessage.tsx": "Error alert component displaying error messages with an AlertCircle icon and a retry button that reloads the page.",
+  "frontend/src/components/JsonViewer.tsx": "Collapsible card component displaying raw JSON response data with copy-to-clipboard functionality and expand/collapse controls.",
+  "frontend/src/components/LoadingSpinner.tsx": "Loading indicator component with animated gradient background, spinning Loader2 icon, and status text for research operations.",
+  "frontend/src/components/ResearchResults.tsx": "Results display component showing query info, timestamp, AI summary card, grid of source cards, and collapsible JSON viewer with timestamp formatting.",
+  "frontend/src/components/SearchBar.tsx": "Form component with search input field and submit button that validates and submits trimmed query text.",
+  "frontend/src/components/SourceCard.tsx": "Card component displaying individual source with title, URL, snippet, and external link icon with hover effects.",
+  "frontend/src/hooks/useActor.ts": "Custom React hook managing actor creation with Internet Identity authentication, query caching, and automatic invalidation of dependent queries when identity changes.",
+  "frontend/src/hooks/useInternetIdentity.ts": "React hook and provider for Internet Identity authentication on ICP, managing login state, identity persistence, and delegation validation with configurable AuthClient options.",
+  "frontend/src/hooks/useQueries.ts": "React hook for submitting research queries to the backend actor, generating mock research data with summary and sources when the backend is unavailable.",
+  "frontend/src/index.css": "Tailwind CSS configuration with custom CSS variables for light/dark themes, custom scrollbar styling, and fade-in animation utilities using oklch color space.",
+  "frontend/src/main.tsx": "React application entry point that wraps the App component with QueryClientProvider and InternetIdentityProvider for state management and authentication.",
+  "frontend/tailwind.config.js": "Tailwind configuration extending the default theme with custom colors using oklch, border radius variables, glow shadows, and accordion/fade-in animations with typography and container query plugins.",
+  "project_state.json": "Project metadata tracking architectural decisions, features, and requirements for an AI Research Agent with Python FastAPI backend, Gemini API integration, and HTML/Tailwind frontend targeting under 400 lines of code."
+}

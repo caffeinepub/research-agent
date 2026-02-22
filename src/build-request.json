@@ -1,0 +1,20 @@
+{
+  "kind": "build_request",
+  "title": "Retry deployment with existing codebase",
+  "projectName": "Research Agent",
+  "priority": "normal",
+  "requirements": [],
+  "constraints": [
+    "Do not modify any existing code",
+    "Use the exact same codebase that was previously built"
+  ],
+  "nonGoals": [
+    "Adding new features",
+    "Changing functionality",
+    "Updating dependencies"
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 5,
+  "summary": "Full-stack AI Research Agent web application using Gemini API with Google Search grounding. Backend: Python FastAPI with google-generativeai SDK. Frontend: HTML/Tailwind/Vanilla JS. Features include research query processing, AI-summarized answers, web source display, JSON output view, and modern dark-themed UI.",
+  "architectural_notes": [
+    "Backend: Python FastAPI with google-generativeai SDK and Uvicorn server",
+    "Frontend: HTML with Tailwind CSS and Vanilla JavaScript (no frameworks)",
+    "API Integration: Gemini 1.5 Pro with Google Search grounding enabled",
+    "Project structure: backend/ (main.py, gemini_service.py, models.py) and frontend/ (index.html, script.js)",
+    "Environment: GEMINI_API_KEY loaded from .env file",
+    "Target: Under 400 total lines of code, lightweight and production-ready"
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "existing_features": [
+    {
+      "id": "feature-create-landing-page-with-centered-search-bar-research-agent-title-and-ai-powered-web-grounded-research-subtitle",
+      "title": "Create landing page with centered search bar, 'Research Agent' title, and 'AI-powered web-grounded research' subtitle",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-search-submission-flow-with-loading-animation-backend-api-call-and-display-of-ai-summary-5-8-sentences-source-cards-with-title-link-snippet-expandable-json-view-and-timestamp",
+      "title": "Implement search submission flow with loading animation, backend API call, and display of AI summary (5-8 sentences), source cards with title/link/snippet, expandable JSON view, and timestamp",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-modern-dark-theme-ui-with-smooth-transitions-rounded-cards-and-responsive-layout-using-tailwind-css",
+      "title": "Apply modern dark theme UI with smooth transitions, rounded cards, and responsive layout using Tailwind CSS",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-error-handling-to-display-clean-ui-error-message-when-backend-is-unavailable-or-returns-an-error",
+      "title": "Add error handling to display clean UI error message when backend is unavailable or returns an error",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Landing page with centered search bar, title and subtitle",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Backend POST /research endpoint with Gemini API integration and search grounding",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Display AI summary (5-8 sentences) with source cards and expandable JSON view",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Modern dark theme UI with smooth transitions and responsive layout",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-5",
+      "summary": "CORS support, error handling, and environment variable configuration",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-6",
+      "summary": "Deployment instructions for local, Render, and Vercel",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-7",
+      "summary": "Implement backend Motoko actor with a research query endpoint that accepts a query string and returns a response containing query, summary, sources array (with title, url, snippet), and ISO-8601 timestamp",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Research Agent",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}
